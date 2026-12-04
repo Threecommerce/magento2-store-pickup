@@ -3,6 +3,19 @@
 All notable changes to this module are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## 2.3.0 - 2026-12-04
+
+### Added
+- **Loki Checkout support** (Hyvä and Luma), with no extra module: store picker (list and map, first
+  store preselected) rendered by Loki under the "Store Pickup" method when it is selected, through the
+  `loki-checkout.shipping.methods.storepickup_pickup.form` block (`loki_checkout.xml`,
+  `loki/pickup.phtml`, `js/loki-pickup.js`). Layout, template and JS only: no PHP class depends on Loki,
+  so the module still compiles without it. The chosen store is saved with the existing
+  `storepickup/pickup/save` endpoint and copied to the order as on the other checkouts.
+
+### Changed
+- `css/pickup.css`: card styles shared by Hyvä and Loki; new `.osc-pickup__error` message.
+
 ## 2.2.1 - 2026-11-26
 
 ### Fixed
